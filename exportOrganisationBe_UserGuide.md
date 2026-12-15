@@ -48,13 +48,13 @@ Settings are constants at the top of the script. Edit them to point at a differe
 
 | Constant | Current value | Meaning |
 |---|---|---|
-| `ROOT_GUID` | `c360_organization_1790640643461` | Default Business Entity to export |
-| `ADO_ORG` | `MSD-Production` | Azure DevOps organisation |
+| `ROOT_GUID` | `c360_organization_nnnnnn` | Default Business Entity to export |
+| `ADO_ORG` | `Production` | Azure DevOps organisation |
 | `ADO_PROJECT` | `Enterprise-Data-Management` | Azure DevOps project |
 | `ADO_REPO` | `informatica_iics` | Git repository |
 | `ADO_BRANCH` | `development` | Branch that is read |
 | `BE_FOLDER` | `/Explore/M1 MDM Configuration/Business Entity` | Repo folder containing the `.dat` files |
-| `ADO_RESOURCE_ID` | `499b84ac-1321-427f-aa17-267ca6975798` | Azure DevOps resource ID used when requesting a browser-sign-in token |
+| `ADO_RESOURCE_ID` | `********-****-****-****-************` | Azure DevOps resource ID used when requesting a browser-sign-in token |
 | `PAT_ENV_VARS` | see section 2 | Environment variables searched for a PAT |
 | `IN_DIR` / `OUT_DIR` | `<project>/in`, `<project>/out` | Download and output folders (`<project>` is the parent of the folder containing the script) |
 
