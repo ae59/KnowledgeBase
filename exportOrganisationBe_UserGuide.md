@@ -230,14 +230,14 @@ from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
 # Change this to export a different business entity (an optional first command-line argument overrides it)
-ROOT_GUID = "c360_organization_1790640643461"
+ROOT_GUID = "c360_organization_nnnnnn"
 
-ADO_ORG = "MSD-Production"
+ADO_ORG = "Production"
 ADO_PROJECT = "Enterprise-Data-Management"
 ADO_REPO = "informatica_iics"
 ADO_BRANCH = "development"
-BE_FOLDER = "/Explore/M1 MDM Configuration/Business Entity"
-ADO_RESOURCE_ID = "499b84ac-1321-427f-aa17-267ca6975798"
+BE_FOLDER = "/Explore/MDM_Configuration/Business Entity"
+ADO_RESOURCE_ID = "********-****-****-****-************"
 PAT_ENV_VARS = ["AZURE_DEVOPS_EXT_PAT", "ADO_PAT", "AZURE_DEVOPS_PAT"]
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
