@@ -296,12 +296,12 @@ Role columns repeat on every privilege row of that role. Roles without privilege
 
 ```yaml
 baseUrl: https://dm-ap.informaticacloud.com
-orgId: 9WQUYudL6cpjp7piBVYZMv
+orgId: **********************
 msLoginUrl: https://login.microsoftonline.com
-tenantId: e40c4f52-99bd-4d4f-bf7e-d001a2ca6556
-clientId: a1353fcf-5f99-4711-9822-afcb47d32fa3
+tenantId: ********-****-****-****-************
+clientId: ********-****-****-****-************
 clientSecret: ********
-scope: api://9WQUYudL6cpjp7piBVYZMv.dm-ap.informaticacloud.com/Custom.Read
+scope: api://<orgId>.dm-ap.informaticacloud.com/Custom.Read
 grantType: password
 username: ********
 password: ********
